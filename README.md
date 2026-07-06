@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi there! 👋 I'm Hafsa Salman
 
-<!--
-**hafsasalman1004-wq/hafsasalman1004-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌱 About Me
+- 🎓 I'm currently learning Python.
+- 💻 I use GitHub to share my assignments and practice projects.
+- 📚 I'm improving my programming skills step by step.
+- 🚀 My goal is to become a skilled Python Developer.
 
-Here are some ideas to get you started:
+## 🛠️ Currently Learning
+- Python Basics
+- Variables
+- Data Types
+- Conditions
+- Loops
+- Functions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 My GitHub
+Here you'll find my Python practice programs, assignments, and future projects.
+
+⭐ Thanks for visiting my profile!
